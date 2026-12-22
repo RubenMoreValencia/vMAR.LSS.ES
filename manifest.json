@@ -1,0 +1,97 @@
+{
+  "schema_version": "lss.resources.v1",
+  "language": "es",
+  "resource_version": "0.1.0-es",
+  "source_package": "Lexico.DSNeuralRNAS",
+  "source_version": "0.3.3.4",
+  "source_archive": "02-SemLexPLN.zip",
+  "source_archive_sha256": "786175e2bb13d90a764a8e3c7fd4e73a2775cecb06d912e82dd3444a31a729e0",
+  "files": [
+    {
+      "name": "01_lexico_es_general_dsneuralrnas.csv",
+      "bytes": 119956,
+      "sha256": "bca190fe34f4e2facddf7bdcf6a7ee726cd0d10b4f03e3119bae7db0dc59d046",
+      "rows": 1018,
+      "columns": [
+        "id_palabra",
+        "palabra",
+        "lema",
+        "categoria_gramatical",
+        "subcategoria",
+        "validez",
+        "registro",
+        "fuente_base",
+        "confianza",
+        "peso_semantico",
+        "peso_funcional",
+        "procesar_como_stopword",
+        "observacion"
+      ]
+    },
+    {
+      "name": "02_semantico_es_general_dsneuralrnas.csv",
+      "bytes": 76671,
+      "sha256": "dfc66ce7dd8704d9fd194561235e3525622f3d614ad3aabec17539e17465bd52",
+      "rows": 1018,
+      "columns": [
+        "id_palabra",
+        "lema",
+        "tipo_semantico",
+        "dominio",
+        "polaridad",
+        "emocion_asociada",
+        "intensidad",
+        "relacion_semantica",
+        "confianza"
+      ]
+    },
+    {
+      "name": "03_funcional_dsneuralrnas.csv",
+      "bytes": 95090,
+      "sha256": "683095f4d9f41bdf770adaebe28a7299026a90158c86fd01043dfa21cea24379",
+      "rows": 1018,
+      "columns": [
+        "id_palabra",
+        "lema",
+        "rol_funcional",
+        "tipo_dinamico",
+        "stock_asociado",
+        "flujo_asociado",
+        "nivel_trazabilidad",
+        "observacion"
+      ]
+    },
+    {
+      "name": "04_preguntas_basicas_dsneuralrnas.csv",
+      "bytes": 5364,
+      "sha256": "7766876fb65ed966f37a681b006bfde11e31c3fafe456c5596097166d77409c7",
+      "rows": 60,
+      "columns": [
+        "id_pregunta",
+        "patron_pregunta",
+        "intencion",
+        "modulo_activado",
+        "tipo_respuesta",
+        "requiere_evidencia",
+        "nivel_dificultad"
+      ]
+    },
+    {
+      "name": "05_variantes_lexicas_dsneuralrnas.csv",
+      "bytes": 26764,
+      "sha256": "8e25db0730abadba041d3b10c945e39e0395eaf9ca2e11458f4f21ad4ccfb597",
+      "rows": 278,
+      "columns": [
+        "id_variante",
+        "forma",
+        "lema",
+        "id_palabra",
+        "tipo_variante",
+        "categoria_gramatical",
+        "regla",
+        "confianza",
+        "observacion"
+      ]
+    }
+  ]
+}

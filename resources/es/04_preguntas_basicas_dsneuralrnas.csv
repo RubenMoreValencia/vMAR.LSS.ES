@@ -1,0 +1,61 @@
+id_pregunta,patron_pregunta,intencion,modulo_activado,tipo_respuesta,requiere_evidencia,nivel_dificultad
+Q001,que palabras se repiten,frecuencia,modulo_lexico,lista_tabla,si,basico
+Q002,cuales palabras se repiten,frecuencia,modulo_lexico,lista_tabla,si,basico
+Q003,que palabra aparece mas,frecuencia,modulo_lexico,lista_tabla,si,basico
+Q004,cuales son las palabras frecuentes,frecuencia,modulo_lexico,lista_tabla,si,basico
+Q005,que sustantivos aparecen,gramatical,modulo_gramatical,lista_tabla,si,basico
+Q006,que verbos aparecen,gramatical,modulo_gramatical,lista_tabla,si,basico
+Q007,que adjetivos aparecen,gramatical,modulo_gramatical,lista_tabla,si,basico
+Q008,que conectores aparecen,gramatical,modulo_gramatical,lista_tabla,si,basico
+Q009,que articulos aparecen,gramatical,modulo_gramatical,lista_tabla,si,basico
+Q010,que pronombres aparecen,gramatical,modulo_gramatical,lista_tabla,si,basico
+Q011,que emocion domina,emocion,modulo_semantico_afectivo,interpretacion,si,basico
+Q012,que emociones aparecen,emocion,modulo_semantico_afectivo,interpretacion,si,basico
+Q013,el texto expresa tristeza,emocion,modulo_semantico_afectivo,interpretacion,si,basico
+Q014,el texto expresa alegria,emocion,modulo_semantico_afectivo,interpretacion,si,basico
+Q015,que tono emocional tiene,emocion,modulo_semantico_afectivo,interpretacion,si,basico
+Q016,que elementos de naturaleza aparecen,naturaleza,modulo_semantico_naturaleza,lista_interpretada,si,basico
+Q017,que palabras son de naturaleza,naturaleza,modulo_semantico_naturaleza,lista_interpretada,si,basico
+Q018,que ambiente aparece en el texto,naturaleza,modulo_semantico_naturaleza,lista_interpretada,si,basico
+Q019,que elementos ambientales aparecen,naturaleza,modulo_semantico_naturaleza,lista_interpretada,si,basico
+Q020,que acciones aparecen,accion,modulo_accion_movimiento,lista_interpretada,si,basico
+Q021,que palabras indican accion,accion,modulo_accion_movimiento,lista_interpretada,si,basico
+Q022,que movimiento aparece,accion,modulo_accion_movimiento,lista_interpretada,si,basico
+Q023,que verbos indican cambio,accion,modulo_accion_movimiento,lista_interpretada,si,basico
+Q024,que cambia en el texto,transformacion,modulo_dinamico_textual,trayectoria,si,medio
+Q025,que transformacion ocurre,transformacion,modulo_dinamico_textual,trayectoria,si,medio
+Q026,como cambia el texto,transformacion,modulo_dinamico_textual,trayectoria,si,medio
+Q027,que estado inicial y final aparece,transformacion,modulo_dinamico_textual,trayectoria,si,medio
+Q028,cual es la trayectoria textual,transformacion,modulo_dinamico_textual,trayectoria,si,medio
+Q029,que palabras funcionan como estado,dsneuralrnas,modulo_roles_dsneuralrnas,lista_tabla,si,medio
+Q030,que palabras funcionan como flujo,dsneuralrnas,modulo_roles_dsneuralrnas,lista_tabla,si,medio
+Q031,que palabras funcionan como stock,dsneuralrnas,modulo_roles_dsneuralrnas,lista_tabla,si,medio
+Q032,que palabras son transiciones,dsneuralrnas,modulo_roles_dsneuralrnas,lista_tabla,si,medio
+Q033,que palabras son perturbaciones,dsneuralrnas,modulo_roles_dsneuralrnas,lista_tabla,si,medio
+Q034,que palabras indican control,dsneuralrnas,modulo_roles_dsneuralrnas,lista_tabla,si,medio
+Q035,que evidencia sostiene la respuesta,evidencia,modulo_evidencia_textual,evidencia,si,basico
+Q036,cuales palabras justifican la respuesta,evidencia,modulo_evidencia_textual,evidencia,si,basico
+Q037,donde esta la evidencia en el texto,evidencia,modulo_evidencia_textual,evidencia,si,basico
+Q038,resume el texto,resumen,modulo_resumen_basico,interpretacion,si,basico
+Q039,cual es la idea principal,resumen,modulo_resumen_basico,interpretacion,si,basico
+Q040,que tema central aparece,resumen,modulo_resumen_basico,interpretacion,si,basico
+Q041,que sentido general tiene,resumen,modulo_resumen_basico,interpretacion,si,basico
+Q042,compara el inicio y el final,comparacion,modulo_comparacion_textual,comparacion,si,medio
+Q043,que diferencia hay entre inicio y final,comparacion,modulo_comparacion_textual,comparacion,si,medio
+Q044,hay contraste en el texto,comparacion,modulo_comparacion_textual,comparacion,si,medio
+Q045,que palabras son validas,lexico,modulo_validacion_lexica,lista_tabla,si,basico
+Q046,que palabras no estan registradas,lexico,modulo_validacion_lexica,lista_tabla,si,basico
+Q047,que palabras no reconoce el diccionario,lexico,modulo_validacion_lexica,lista_tabla,si,basico
+Q048,pregunta basica patron 48,otro,modulo_generico,interpretacion,si,basico
+Q049,pregunta basica patron 49,otro,modulo_generico,interpretacion,si,basico
+Q050,pregunta basica patron 50,otro,modulo_generico,interpretacion,si,basico
+Q051,pregunta basica patron 51,otro,modulo_generico,interpretacion,si,basico
+Q052,pregunta basica patron 52,otro,modulo_generico,interpretacion,si,basico
+Q053,pregunta basica patron 53,otro,modulo_generico,interpretacion,si,basico
+Q054,pregunta basica patron 54,otro,modulo_generico,interpretacion,si,basico
+Q055,pregunta basica patron 55,otro,modulo_generico,interpretacion,si,basico
+Q056,pregunta basica patron 56,otro,modulo_generico,interpretacion,si,basico
+Q057,pregunta basica patron 57,otro,modulo_generico,interpretacion,si,basico
+Q058,pregunta basica patron 58,otro,modulo_generico,interpretacion,si,basico
+Q059,pregunta basica patron 59,otro,modulo_generico,interpretacion,si,basico
+Q060,pregunta basica patron 60,otro,modulo_generico,interpretacion,si,basico

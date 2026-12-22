@@ -1,0 +1,12 @@
+{
+  "project": "vMAR.LSS.ES",
+  "software_version": "0.1.0-h03",
+  "milestone": "LSS-H03",
+  "status": "local-candidate",
+  "language": "es",
+  "source_package": "Lexico.DSNeuralRNAS",
+  "source_version": "0.3.3.4",
+  "dependency": "vMAR.LSS >= 0.2 (same minor when using installed CMake package)",
+  "macos_acceptance": "pending",
+  "r_acceptance": "pending"
+}

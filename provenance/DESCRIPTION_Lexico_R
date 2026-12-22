@@ -1,0 +1,25 @@
+Package: Lexico.DSNeuralRNAS
+Type: Package
+Title: Infraestructura Lexico-Semantica para PLN.DSNeuralRNAS
+Version: 0.3.3.4
+Authors@R: person(given = "Ruben Alexander", family = "More Valencia", role = c("aut", "cre"), email = "rmorev@unp.edu.pe")
+Description: Consolida diccionarios lexicos, semanticos, funcionales y de preguntas basicas para el procesamiento inicial de textos en espanol general dentro del ecosistema DSNeuralRNAS. La libreria no implementa una LSTM; prepara la capa lexica-semantica trazable para una futura Unidad Dinamica Textual con Memoria Trazable, UDT-MT DSNeuralRNAS. Desde v0.2.1 incorpora una politica explicita de documentacion roxygen2 fuerte y validacion obligatoria de versiones. Desde v0.2.2 amplia la resolucion lexica con determinantes, contracciones frecuentes, voz, variantes verbales y variantes de genero-numero para reducir falsas emergencias semanticas en textos poeticos breves. Desde v0.2.3 incorpora enriquecimiento por lotes para importar, validar, integrar y exportar ampliaciones lexicas y variantes curadas de manera trazable. Desde v0.3.3 incorpora una ampliacion semantico-relacional para flujos, conectores, modificadores y evidencias orientadas a UDT-MT.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+Depends: R (>= 4.1.0)
+Imports:
+    utils,
+    stats
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown,
+    udpipe,
+    stopwords,
+    tibble,
+    dplyr,
+    readr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0

@@ -1,0 +1,12 @@
+{
+  "schema_version": "lss.profile.v1",
+  "id": "es-general-0.1.0",
+  "language": "es",
+  "revision": "0.1.0",
+  "normalization": "pending-lex-h03",
+  "tokenization": "pending-lex-h03",
+  "morphology": "pending-lex-h03",
+  "syntax": "pending-pln-h03",
+  "semantics": "pending-lss-h04",
+  "resource_id": "lexico-dsneuralrnas-es-0.3.3.4"
+}
